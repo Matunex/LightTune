@@ -2,8 +2,6 @@
 
 <img src="assets/banner.svg" alt="LightTune — Your console. Your colors." width="100%" />
 
-<img src="assets/icon.webp" alt="LightTune app icon" width="112" />
-
 # LightTune
 
 Advanced lighting customization for PlayStation 4 consoles and DualShock 4 controllers.
@@ -18,7 +16,12 @@ Advanced lighting customization for PlayStation 4 consoles and DualShock 4 contr
 
 ## Overview
 
-LightTune brings console lighting and controller RGB customization together in a single controller-friendly homebrew interface. Choose a preset, fine-tune your own colors, preview changes and save your favorites.
+<table>
+<tr>
+<td width="108" align="center" valign="middle"><img src="assets/icon.webp" alt="LightTune app icon" width="96" /></td>
+<td valign="middle">LightTune brings console lighting and controller RGB customization together in a single controller-friendly homebrew interface. Choose a preset, fine-tune your own colors, preview changes and save your favorites.</td>
+</tr>
+</table>
 
 ## Features
 
