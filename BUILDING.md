@@ -4,7 +4,7 @@
 
 A clean build of the main application was completed successfully on Ubuntu WSL on 2026-12-06 using the existing OpenOrbis and GoldHEN SDK installations, the local RC1 source files, embedded ELF/PRX headers, and SDK packaging modules. The result was a PKG with TITLE_ID `LCTL00001` and APP_VER `1.00`.
 
-The rebuilt main application `eboot.bin` matched the original RC1 binary byte for byte (SHA-256 `c58994e0f23caea619538292387821203726e269c3d22399abab61be7eb1e246`). The regenerated PKG had a different hash, so a byte-identical package rebuild and independent regeneration of the controller plugin have not been established. The original hardware-tested release candidate remains the release artifact; see [SHA256SUMS.txt](SHA256SUMS.txt).
+The rebuilt main application `eboot.bin` matched the original RC1 binary byte for byte (SHA-256 `c58994e0f23caea619538292387821203726e269c3d22399abab61be7eb1e246`). The regenerated PKG had a different hash, so a byte-identical package rebuild has not been established. Both embedded components were independently rebuilt with matching SHA-256 hashes, as documented below. The original hardware-tested release candidate remains the release artifact; see [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Development dependencies
 
@@ -60,6 +60,12 @@ A separate clean rebuild on 2026-12-06 using the installed Payload SDK (`sdk-new
 
 The verified compiler invocation used the SDK's `orbis-clang` with `-DLC_METRICS -O2 -Wall -Wextra`. The exact installed SDK binary provenance remains to be verified.
 
+## Controller plugin (v0.99e18f)
+
+A separate clean rebuild on 2026-12-06 using the original C source, the installed OpenOrbis toolchain and the GoldHEN SDK copy under ControllerTests produced a PRX identical to the embedded release component (SHA-256 `92b77451806711bcf3439f70cc78d8f572e51e1f72335e43bf2419ad90fbdd1e`).
+
+All three application components now have independently verified matching binary hashes in the existing development environment. The exact provenance of the separately installed SDK binaries and controller-test SDK copy remains to be verified.
+
 ## Remaining verification
 
-The corresponding-source distribution, including standalone component build recipes, original editable asset inputs where applicable, and exact runtime/source provenance, is still being prepared. This document records the verified main-application build only and is not a claim of a complete reproducible source release.
+The corresponding-source distribution, including standalone component build recipes, original editable asset inputs where applicable, and exact runtime/source provenance, is still being prepared. These checks establish matching application component binaries in the existing environment, not yet a complete corresponding-source distribution or an independently reproducible package.
