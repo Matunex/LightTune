@@ -29,3 +29,19 @@ The original uploaded RC1 PKG was independently checked against the recorded SHA
 The published v0.5.4 tag points to b458dfd, distinct from the local source checkout 0a1aaf9. Its [build workflow](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/blob/v0.5.4/.github/workflows/toolchain.yml) checks out musl without pinning a revision, imports the latest SDL-PS4 and llvm-project release archives, and merges compiler-rt builtins into libc.a. Consequently the compiler matrix label alone is insufficient to identify the linked libc, libc++ or SDL source revisions. Candidate upstream source releases: [SDL-PS4 v1.0](https://github.com/OpenOrbis/SDL-PS4/tree/v1.0), [LLVM fork v1.2](https://github.com/OpenOrbis/llvm-project/tree/v1.2). These are candidates, not verified binary matches. Include compiler-rt notices if its code is present. The [module and CRT source notes](https://github.com/OpenOrbis/OpenOrbis-PS4-Toolchain/blob/v0.5.4/src/README.md) identify musl as the application CRT provider and the SDK repository as the source for the empty module stubs.
 
 GPLv3 section 6(d) permits corresponding-source access on a different server with clear directions and equivalent access; the distributor remains responsible for ensuring availability. See https://www.gnu.org/licenses/gpl-3.0.html. This does not resolve the unpinned revisions above. The existing private release draft remains unpublished.
+
+## License file verification (2026-12-06)
+
+Compared the actual license files in the private source draft archive with upstream Git blob SHA-1 identifiers. Exact matches:
+
+| File | Upstream reference | Git blob SHA-1 |
+| --- | --- | --- |
+| GoldHEN-LICENSE.txt | GoldHEN SDK bcea3c7 | 2cfe87bee2941af7b3bb82b2bb492f5f1e29757c |
+| OpenOrbis-LICENSE.txt | OpenOrbis v0.5.4 | f288702d2fa16d3cdf0035b15a9fcbc552cd88e7 |
+| SDL2-LICENSE.txt | SDL-PS4 v1.0 | 1a5e2b643bda3bc3cfbca576c013ddeace1ffa5c |
+| libcxx-LICENSE.txt | llvm-project v1.2 | e159d283443f92ac78b964d2bccebe8f95d5d445 |
+| musl-COPYRIGHT.txt | OpenOrbis/musl master as retrieved on 2026-12-06 | e6472371462f7ce7c23a2d477dbb14445aecbf77 |
+
+Added the upstream v1.2 license texts for [libc++abi](licenses/libcxxabi-LICENSE.txt), [libunwind](licenses/libunwind-LICENSE.txt) and [compiler-rt](licenses/compiler-rt-LICENSE.txt) to the private repository as a precaution. These texts contain Apache-2.0 with LLVM exceptions and legacy notices. They are verified upstream copies, not proof that every corresponding runtime was linked or came from that exact version. The Payload SDK README and CRT at the recorded checkout confirm GPLv3-or-later with file-specific exceptions, including BSD headers. The Inter font license is present in the archive; exact font provenance remains unverified.
+
+The original PKG independently matches the recorded SHA-256. Remaining practical evidence needed: identify the actual installed runtime source revisions and confirm the preferred editable asset inputs or their provenance. The installed SDK archive was not supplied to this review, and the local build environment is inaccessible. No public release has been authorized by this audit.
