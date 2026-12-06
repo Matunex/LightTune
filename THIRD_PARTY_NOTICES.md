@@ -61,3 +61,8 @@ The two upstream source trees and licensing declarations are now reviewed togeth
 ## Local SDK source snapshots supplied
 
 See [SDK-REVIEW-RESULTS.md](SDK-REVIEW-RESULTS.md) for the combined archive audit, confirmed checkout revisions, ten matching upstream file hashes, and remaining correspondence limits. This supersedes earlier statements that both root source checkouts were unavailable. The binary release remains private.
+
+
+## Maintainer clarification: shared GoldHEN SDK
+
+On 2026-12-06 the maintainer confirmed that the two GoldHEN SDK directories were consolidated into the root `GoldHEN_Plugins_SDK` checkout. The missing `ControllerTests/GoldHEN_Plugins_SDK` directory is therefore expected, not a request for a second source snapshot. The archived controller build script retains the historical path. For future builds point `GOLDHEN_SDK` at the shared checkout. The supplied shared source revision is `bcea3c7ef01dac6d7f9f49ebf9e90fe66d86f5f7`. This clarification supersedes earlier duplicate-checkout requests; it is maintainer testimony, not an independent binary-to-source verification of the historical CRT object. Other outstanding source correspondence questions are unchanged.
