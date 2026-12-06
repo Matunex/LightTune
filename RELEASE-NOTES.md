@@ -1,0 +1,25 @@
+# LightTune v1.0 RC1
+
+The first public-testing release candidate of LightTune, a PS4 console and DualShock 4 lighting controller.
+
+## Highlights
+
+- Redesigned interface with custom lighting, dynamic effects and live previews.
+- Saved color library with separate console and controller profiles.
+- Background lighting and configurable in-game controller lighting priorities.
+- Improved controller navigation and animated startup.
+- Automatic model selection tested on one FAT and one Pro console.
+
+## Compatibility and feedback
+
+Tested with an original DualShock 4 V2 and one third-party DS4-compatible controller. Slim console LED support remains experimental and read-only; other hardware revisions and firmware combinations may behave differently.
+
+Read [Known Issues](KNOWN-ISSUES.md) and [Community Testing](TESTING.md). Please include your console family, model number (not serial number), firmware, controller revision and sanitized logs in a bug report.
+
+## Planned release assets
+
+- `LightTune-v1.0-RC1.pkg`
+- `SHA256SUMS.txt`
+- Applicable license notices and corresponding source as required.
+
+Release assets are not published yet. Verify the actual package and redistribution obligations before publishing. RC1 is a prerelease, not a stable 1.0 release.
