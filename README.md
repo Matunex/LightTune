@@ -1,8 +1,8 @@
 <div align="center">
 
-# LightTune
+<img src="assets/banner.svg" alt="LightTune — Your console. Your colors." width="100%" />
 
-**Your console. Your colors.**
+# LightTune
 
 Advanced lighting customization for PlayStation 4 consoles and DualShock 4 controllers.
 
@@ -15,6 +15,8 @@ Advanced lighting customization for PlayStation 4 consoles and DualShock 4 contr
 </div>
 
 ## Overview
+
+<img src="assets/icon.webp" alt="LightTune app icon" width="144" align="right" />
 
 LightTune brings console lighting and controller RGB customization together in a single controller-friendly homebrew interface. Choose a preset, fine-tune your own colors, preview changes and save your favorites.
 
@@ -29,6 +31,10 @@ LightTune brings console lighting and controller RGB customization together in a
 - Automatic console model detection and manual profile selection.
 - D-pad, analog stick and compatible touchpad navigation.
 - Animated startup screen and persistent settings.
+
+## Interface previews
+
+The Console, Controller, My Colors and startup screens are shown in [development previews](assets/screenshots/). These are SDL2 desktop renders from earlier builds, not photographs or captures of the final PS4 release. Final hardware screenshots will be added when available.
 
 ## Compatibility
 
@@ -59,6 +65,8 @@ The first public release is being prepared. Once available, the release page wil
 - Games can override controller colors; behavior depends on the selected priority and game.
 - Persistent controller RGB in the PS4 Home Menu is not confirmed.
 - RC1 focuses on one controller.
+
+See [Known Issues](KNOWN-ISSUES.md) for additional details and [Changelog](CHANGELOG.md) for release changes.
 
 ## Roadmap
 
