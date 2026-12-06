@@ -1,5 +1,8 @@
 # Interface previews
 
-Development SDL2 renders are being prepared for upload. Expected files: `console.jpg`, `controller.jpg`, `my-colors.jpg`, `startup.jpg`.
+These SDL2 desktop renders are from earlier development builds, not final PS4 hardware captures. Some screens may display development labels.
 
-These earlier development renders may still display DEV labels. They are not final PS4 hardware captures.
+- [Console lighting](console.jpg)
+- [Controller lighting](controller.jpg)
+- [My Colors](my-colors.jpg)
+- [Startup screen](startup.jpg)
