@@ -16,6 +16,20 @@ Tested with an original DualShock 4 V2 and one third-party DS4-compatible contro
 
 Read [Known Issues](KNOWN-ISSUES.md) and [Community Testing](TESTING.md). Please include your console family, model number (not serial number), firmware, controller revision and sanitized logs in a bug report.
 
+## Installation
+
+Follow the [installation and verification guide](INSTALLATION.md). RC1 requires a compatible, already configured PS4 homebrew environment.
+
+## Package information
+
+| Field | Value |
+| --- | --- |
+| Version | v1.0 RC1 (APP_VER 1.00) |
+| Title ID | `LCTL00001` |
+| Package | `LightTune-v1.0-RC1.pkg` |
+| Size | 6,619,136 bytes |
+| SHA256 | See [SHA256SUMS.txt](SHA256SUMS.txt) |
+
 ## Planned release assets
 
 - `LightTune-v1.0-RC1.pkg`
