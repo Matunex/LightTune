@@ -1,0 +1,59 @@
+# Building LightTune v1.0 RC1
+
+## Verification status
+
+A clean build of the main application was completed successfully on Ubuntu WSL on 2026-12-06 using the existing OpenOrbis and GoldHEN SDK installations, the local RC1 source files, embedded ELF/PRX headers, and SDK packaging modules. The result was a PKG with TITLE_ID `LCTL00001` and APP_VER `1.00`.
+
+This does not establish a byte-identical rebuild or independent regeneration of the embedded components. The original hardware-tested release candidate remains the release artifact; see [SHA256SUMS.txt](SHA256SUMS.txt).
+
+## Development dependencies
+
+- OpenOrbis PS4 Toolchain and its packaging utilities.
+- Clang, LLD, GNU Make, Python 3 and a compatible Linux or macOS build environment.
+- GoldHEN Plugins SDK, including its built `libGoldHEN_Hook.a`.
+- PS4 Payload SDK to rebuild the background service.
+
+Observed source checkout revisions:
+
+| Repository | Revision |
+| --- | --- |
+| OpenOrbis-PS4-Toolchain | `0a1aaf9dd4a92695538bdeb09fb056d06dd11725` |
+| GoldHEN_Plugins_SDK | `bcea3c7ef01dac6d7f9f49ebf9e90fe66d86f5f7` |
+| ps4-payload-dev/sdk | `908baf5b1ac3b48bac0bebf213753d65e25e3c77` |
+
+These are observed checkout revisions, not verified identities of the separately installed binary toolchains.
+
+## Main application
+
+The project Makefile expects this directory layout:
+
+```text
+workspace/
+  GoldHEN_Plugins_SDK/
+  LightControl/
+    Makefile
+    LightControl/
+      main.cpp
+      ...
+    sce_module/
+      libc.prx
+      libSceFios2.prx
+    sce_sys/
+      icon0.png
+      about/right.sprx
+```
+
+With a compatible OpenOrbis installation, the SDK-provided packaging modules, and all required source and asset files in place:
+
+```bash
+export OO_PS4_TOOLCHAIN=/path/to/OpenOrbis/PS4Toolchain
+export DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1
+cd LightControl
+make
+```
+
+The Makefile builds `IV0000-LCTL00001_00-LIGHTCONTROL0000.pkg`. Additional compatible host libraries may be necessary for the packaging tools.
+
+## Remaining verification
+
+The corresponding-source distribution, including standalone component build recipes, original editable asset inputs where applicable, and exact runtime/source provenance, is still being prepared. This document records the verified main-application build only and is not a claim of a complete reproducible source release.
