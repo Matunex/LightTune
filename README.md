@@ -2,6 +2,8 @@
 
 <img src="assets/banner.svg" alt="LightTune — Your console. Your colors." width="100%" />
 
+<img src="assets/icon.webp" alt="LightTune app icon" width="112" />
+
 # LightTune
 
 Advanced lighting customization for PlayStation 4 consoles and DualShock 4 controllers.
@@ -15,8 +17,6 @@ Advanced lighting customization for PlayStation 4 consoles and DualShock 4 contr
 </div>
 
 ## Overview
-
-<img src="assets/icon.webp" alt="LightTune app icon" width="144" align="right" />
 
 LightTune brings console lighting and controller RGB customization together in a single controller-friendly homebrew interface. Choose a preset, fine-tune your own colors, preview changes and save your favorites.
 
@@ -34,7 +34,13 @@ LightTune brings console lighting and controller RGB customization together in a
 
 ## Interface previews
 
-The Console, Controller, My Colors and startup screens are shown in [development previews](assets/screenshots/). These are SDL2 desktop renders from earlier builds, not photographs or captures of the final PS4 release. Final hardware screenshots will be added when available.
+| Console lighting | Controller lighting |
+| :---: | :---: |
+| [![Console lighting](assets/screenshots/console.jpg)](assets/screenshots/console.jpg) | [![Controller lighting](assets/screenshots/controller.jpg)](assets/screenshots/controller.jpg) |
+| **My Colors** | **Startup screen** |
+| [![My Colors](assets/screenshots/my-colors.jpg)](assets/screenshots/my-colors.jpg) | [![Startup screen](assets/screenshots/startup.jpg)](assets/screenshots/startup.jpg) |
+
+*Development SDL2 desktop renders from earlier builds, not final PS4 hardware captures.* [Full-size previews](assets/screenshots/).
 
 ## Compatibility
 
