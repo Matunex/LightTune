@@ -4,7 +4,7 @@
 
 A clean build of the main application was completed successfully on Ubuntu WSL on 2026-12-06 using the existing OpenOrbis and GoldHEN SDK installations, the local RC1 source files, embedded ELF/PRX headers, and SDK packaging modules. The result was a PKG with TITLE_ID `LCTL00001` and APP_VER `1.00`.
 
-This does not establish a byte-identical rebuild or independent regeneration of the embedded components. The original hardware-tested release candidate remains the release artifact; see [SHA256SUMS.txt](SHA256SUMS.txt).
+The rebuilt main application `eboot.bin` matched the original RC1 binary byte for byte (SHA-256 `c58994e0f23caea619538292387821203726e269c3d22399abab61be7eb1e246`). The regenerated PKG had a different hash, so a byte-identical package rebuild and independent regeneration of the embedded components have not been established. The original hardware-tested release candidate remains the release artifact; see [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Development dependencies
 
