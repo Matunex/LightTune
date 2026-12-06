@@ -65,7 +65,7 @@ In Minecraft testing on the FAT and Pro units, CPU and RAM readings and the repo
 
 ## Getting started
 
-The first public release is being prepared. Once available, the release page will contain the package, checksum and installation notes.
+The first public release is being prepared. Once available, the release page will contain the package and required accompanying files. See the [installation guide](INSTALLATION.md), [RC1 release notes](RELEASE-NOTES.md) and [SHA256 checksum](SHA256SUMS.txt) for details.
 
 ## Known limitations
 
