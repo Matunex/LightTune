@@ -19,3 +19,10 @@ No full SDK uploads or repeat console tests are requested. The review does not c
 ## Maintainer clarification: shared GoldHEN SDK
 
 On 2026-12-06 the maintainer confirmed that the two GoldHEN SDK directories were consolidated into the root `GoldHEN_Plugins_SDK` checkout. The missing `ControllerTests/GoldHEN_Plugins_SDK` directory is therefore expected, not a request for a second source snapshot. The archived controller build script retains the historical path. For future builds point `GOLDHEN_SDK` at the shared checkout. The supplied shared source revision is `bcea3c7ef01dac6d7f9f49ebf9e90fe66d86f5f7`. This clarification supersedes earlier duplicate-checkout requests; it is maintainer testimony, not an independent binary-to-source verification of the historical CRT object. Other outstanding source correspondence questions are unchanged.
+
+
+## Embedded component and UI asset checks
+
+The supplied consolidated RC1 source ZIP was inspected directly. Decoding the byte arrays in `service_v099c_embedded.h` (90,744 bytes) and `lc_prx_embedded.h` (54,608 bytes) yields SHA-256 `d739147dc921237da4482a8cc3fd292d43c2a93519d7f4233d4bf503fab9f195` and `92b77451806711bcf3439f70cc78d8f572e51e1f72335e43bf2419ad90fbdd1e`, respectively, matching the recorded local component builds. This confirms embedded component identity, not SDK runtime source provenance.
+
+All nine UI raster assets in `lt_ui_assets.h` were recovered as RGBA PNGs. A new Python/Pillow extraction and encoding utility was tested by decoding, comparing every pixel, re-encoding and checking the regenerated header against the PNGs. All nine passed. The recovered raster assets and utility are a separate private supplement, `LightTune-RC1-UI-assets.zip`, SHA-256 `c4866386cd207f9a3e38d2f2f80ae88ae2ddd397addad0815213e1487d95f3fb`. They are not the original editable vector sources. The original font inputs are still unavailable; no font files are included in the supplement. No changes were made to the tested PKG or release draft. The original PKG SHA-256 was rechecked successfully.
