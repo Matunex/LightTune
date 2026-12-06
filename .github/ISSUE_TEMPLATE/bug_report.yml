@@ -1,0 +1,100 @@
+name: Bug report
+description: Report a reproducible problem with LightTune.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check the known issues and existing reports first.
+        Remove personal information, console serial numbers, account IDs and network addresses from logs or screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: LightTune version
+      placeholder: v1.0 RC1
+    validations:
+      required: true
+  - type: dropdown
+    id: console
+    attributes:
+      label: Console family
+      options:
+        - PS4 FAT
+        - PS4 Slim
+        - PS4 Pro
+        - Unknown
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: CUH model number (not serial number)
+      placeholder: CUH-1216A
+  - type: input
+    id: environment
+    attributes:
+      label: System firmware and homebrew environment version
+    validations:
+      required: true
+  - type: dropdown
+    id: detection
+    attributes:
+      label: Model selection
+      options:
+        - Auto
+        - Manual
+        - Unknown
+  - type: dropdown
+    id: controller
+    attributes:
+      label: Controller
+      options:
+        - Original DualShock 4 V1
+        - Original DualShock 4 V2
+        - Third-party controller
+        - Other / not applicable
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Controller connection
+      options:
+        - Bluetooth
+        - USB
+        - Unknown / not applicable
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the page, effect, brightness, duration and priority settings if relevant.
+      placeholder: |
+        1. Open...
+        2. Select...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs and screenshots
+      description: Attach sanitized logs or screenshots. Never share credentials, serial numbers or other private information.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked the known issues and searched existing reports.
+          required: true
+        - label: I removed private information from my report and attachments.
+          required: true
