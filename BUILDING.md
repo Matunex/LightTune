@@ -4,7 +4,7 @@
 
 A clean build of the main application was completed successfully on Ubuntu WSL on 2026-12-06 using the existing OpenOrbis and GoldHEN SDK installations, the local RC1 source files, embedded ELF/PRX headers, and SDK packaging modules. The result was a PKG with TITLE_ID `LCTL00001` and APP_VER `1.00`.
 
-The rebuilt main application `eboot.bin` matched the original RC1 binary byte for byte (SHA-256 `c58994e0f23caea619538292387821203726e269c3d22399abab61be7eb1e246`). The regenerated PKG had a different hash, so a byte-identical package rebuild and independent regeneration of the embedded components have not been established. The original hardware-tested release candidate remains the release artifact; see [SHA256SUMS.txt](SHA256SUMS.txt).
+The rebuilt main application `eboot.bin` matched the original RC1 binary byte for byte (SHA-256 `c58994e0f23caea619538292387821203726e269c3d22399abab61be7eb1e246`). The regenerated PKG had a different hash, so a byte-identical package rebuild and independent regeneration of the controller plugin have not been established. The original hardware-tested release candidate remains the release artifact; see [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Development dependencies
 
@@ -53,6 +53,12 @@ make
 ```
 
 The Makefile builds `IV0000-LCTL00001_00-LIGHTCONTROL0000.pkg`. Additional compatible host libraries may be necessary for the packaging tools.
+
+## Background service (Stage 4F)
+
+A separate clean rebuild on 2026-12-06 using the installed Payload SDK (`sdk-new`) and the recovered Stage 4F C source produced an ELF identical to the embedded release component (SHA-256 `d739147dc921237da4482a8cc3fd292d43c2a93519d7f4233d4bf503fab9f195`).
+
+The verified compiler invocation used the SDK's `orbis-clang` with `-DLC_METRICS -O2 -Wall -Wextra`. The exact installed SDK binary provenance remains to be verified.
 
 ## Remaining verification
 
