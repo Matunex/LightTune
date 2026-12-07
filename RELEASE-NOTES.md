@@ -37,3 +37,7 @@ Follow the [installation and verification guide](INSTALLATION.md). RC1 requires 
 - `LightTune-v1.0-RC1-source.zip` — project source, build instructions, SDK source snapshots, editable assets and notices. See [RC1 source and licensing information](RELEASE-SOURCE.md).
 
 RC1 is a prerelease, not a stable 1.0 release. Use the attached source asset rather than GitHub's automatically generated source archive.
+
+## Special thanks
+
+**Special thanks to Emilis67** for lending a PS4 FAT console for LightTune development and hardware compatibility testing.
