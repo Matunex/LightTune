@@ -30,10 +30,10 @@ Follow the [installation and verification guide](INSTALLATION.md). RC1 requires 
 | Size | 6,619,136 bytes |
 | SHA256 | See [SHA256SUMS.txt](SHA256SUMS.txt) |
 
-## Planned release assets
+## Release assets
 
 - `LightTune-v1.0-RC1.pkg`
 - `SHA256SUMS.txt`
-- Applicable license notices and corresponding source as required.
+- `LightTune-v1.0-RC1-source.zip` — project source, build instructions, SDK source snapshots, editable assets and notices. See [RC1 source and licensing information](RELEASE-SOURCE.md).
 
-Release assets are not published yet. Verify the actual package and redistribution obligations before publishing. RC1 is a prerelease, not a stable 1.0 release.
+RC1 is a prerelease, not a stable 1.0 release. Use the attached source asset rather than GitHub's automatically generated source archive.
