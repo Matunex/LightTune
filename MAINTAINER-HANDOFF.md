@@ -11,3 +11,8 @@ A single private maintainer bundle has been prepared: LightTune-v1.0-RC1-maintai
 The remaining uncertainty concerns exact linked OpenOrbis runtime source provenance, correspondence between the installed Payload SDK runtime and the supplied source checkout, and original editable asset/font inputs. The recovered raster editing tools do not establish original input provenance. See SDK-REVIEW-RESULTS.md and THIRD_PARTY_NOTICES.md. Identical binary hashes are not required by GPLv3, but applicable corresponding source is required; see https://www.gnu.org/licenses/gpl-faq.html. This review is not legal clearance.
 
 Keep the private release draft unchanged. No more repetitive checksum checks, full SDK uploads or console tests are requested. The consolidated bundle is an optional replacement for the two private review assets, not an instruction to publish. The existing binary remains the tested RC1.
+
+
+## Payload SDK local runtime comparison — 2026-12-07
+
+The maintainer ran a read-only `cmp -s` comparison of `PayloadSDK/sdk-source/crt/crt1.o` against `PayloadSDK/sdk-new/target/lib/crt1.o`, and of `PayloadSDK/sdk-source/libc/libc.a` against `PayloadSDK/sdk-new/target/lib/libc.a`. Both returned MATCH. This is direct evidence of byte-for-byte equality of these two local build artifacts and installed copies. Together with the previously captured clean source checkout and source snapshot, it strengthens the corresponding-source evidence. It is not a fresh independent rebuild or a comparison of every SDK library. Earlier statements that these two installed files had not been compared are superseded. No further comparison of these same two files is requested. The original PKG is unchanged.
