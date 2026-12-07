@@ -30,3 +30,8 @@ All nine UI raster assets in `lt_ui_assets.h` were recovered as RGBA PNGs. A new
 ## Raster font editing tool
 
 Added `tools/font_atlas_tool.py` (Python 3 with Pillow). Run `python tools/font_atlas_tool.py extract PATH_TO/font_atlas.h atlas` to recover three grayscale PNGs and JSON metadata, or `python tools/font_atlas_tool.py encode PATH_TO/new_font_atlas.h atlas` to regenerate the C++ arrays. The local round-trip test compared all 915,840 alpha bytes and 285 advance values and cell dimensions against the original header; all matched. The utility is new, not the original Inter font rasterizer, and does not resolve original font provenance or legal correspondence by itself. Both existing release ZIPs passed integrity tests and the PKG SHA256 matched. No replacement release asset or console rebuild is requested. Remaining review concerns are original editable input provenance and linked runtime correspondence.
+
+
+## Payload SDK local runtime comparison — 2026-12-07
+
+The maintainer ran a read-only `cmp -s` comparison of `PayloadSDK/sdk-source/crt/crt1.o` against `PayloadSDK/sdk-new/target/lib/crt1.o`, and of `PayloadSDK/sdk-source/libc/libc.a` against `PayloadSDK/sdk-new/target/lib/libc.a`. Both returned MATCH. This is direct evidence of byte-for-byte equality of these two local build artifacts and installed copies. Together with the previously captured clean source checkout and source snapshot, it strengthens the corresponding-source evidence. It is not a fresh independent rebuild or a comparison of every SDK library. Earlier statements that these two installed files had not been compared are superseded. No further comparison of these same two files is requested. The original PKG is unchanged.
