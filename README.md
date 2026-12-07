@@ -93,4 +93,6 @@ Please include your console model, firmware, controller model, reproduction step
 
 Developed by Matunex. Built using OpenOrbis and SDL2, with GoldHEN integration. Third-party components retain their respective licenses. The original LightTune code is licensed under [GPL-3.0](LICENSE). See [RC1 source and licensing information](RELEASE-SOURCE.md) for the corresponding source asset, dependency references and third-party notices.
 
+**Special thanks to Emilis67** for lending a PS4 FAT console for LightTune development and hardware compatibility testing.
+
 LightTune is an independent homebrew project and is not affiliated with Sony Interactive Entertainment.
