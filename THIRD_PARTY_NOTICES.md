@@ -71,3 +71,7 @@ On 2026-12-06 the maintainer confirmed that the two GoldHEN SDK directories were
 ## Payload SDK local runtime comparison — 2026-12-07
 
 The maintainer ran a read-only `cmp -s` comparison of `PayloadSDK/sdk-source/crt/crt1.o` against `PayloadSDK/sdk-new/target/lib/crt1.o`, and of `PayloadSDK/sdk-source/libc/libc.a` against `PayloadSDK/sdk-new/target/lib/libc.a`. Both returned MATCH. This is direct evidence of byte-for-byte equality of these two local build artifacts and installed copies. Together with the previously captured clean source checkout and source snapshot, it strengthens the corresponding-source evidence. It is not a fresh independent rebuild or a comparison of every SDK library. Earlier statements that these two installed files had not been compared are superseded. No further comparison of these same two files is requested. The original PKG is unchanged.
+
+## Additional dependency provenance — 2026-12-07
+
+See [DEPENDENCY-SOURCES.md](DEPENDENCY-SOURCES.md) for eight exact archive-to-upstream header comparisons, the candidate musl revision, SDL and LLVM references, and the differing libc++ configuration header. The document also distinguishes the GPL preferred-form requirement from any specific graphics file format and records separate OFL terms. No change to the binary or draft was made.
