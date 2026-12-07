@@ -91,6 +91,6 @@ Please include your console model, firmware, controller model, reproduction step
 
 ## Credits & licensing
 
-Developed by Matunex. Built using OpenOrbis and SDL2, with GoldHEN integration. Third-party components retain their respective licenses. Distribution and project licensing are being finalized before public release.
+Developed by Matunex. Built using OpenOrbis and SDL2, with GoldHEN integration. Third-party components retain their respective licenses. The original LightTune code is licensed under [GPL-3.0](LICENSE). See [RC1 source and licensing information](RELEASE-SOURCE.md) for the corresponding source asset, dependency references and third-party notices.
 
 LightTune is an independent homebrew project and is not affiliated with Sony Interactive Entertainment.
